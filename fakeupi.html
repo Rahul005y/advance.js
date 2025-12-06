@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Promise UI Project</title>
+  <style>
+    *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container{
+  width: 350px;
+  background: #0f172a;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+h2{
+  color: white;
+  margin-bottom: 20px;
+}
+
+.card{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input{
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+button{
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #22c55e;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover{
+  background: #16a34a;
+}
+
+.status{
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: none;
+}
+
+.loading{
+  background: #facc15;
+  color: black;
+}
+
+.success{
+  background: #22c55e;
+  color: black;
+}
+
+.error{
+  background: #ef4444;
+  color: white;
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Title -->
+    <h2>Promise Based Login UI</h2>
+
+    <!-- Form -->
+    <form class="card">
+      <input type="text" placeholder="Username">
+      <input type="password" placeholder="Password">
+      <button type="submit">Login</button>
+    </form>
+
+    <!-- Loading State -->
+    <div class="status loading">
+      Loading...
+    </div>
+
+    <!-- Success State -->
+    <div class="status success">
+      ✅ Login Successful
+    </div>
+
+    <!-- Error State -->
+    <div class="status error">
+      ❌ Invalid Credentials
+    </div>
+
+  </div>
+
+  <script src="fake.js"></script>
+</body>
+</html>

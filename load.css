@@ -1,0 +1,37 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #111827;
+  font-family: sans-serif;
+}
+
+.card {
+  background: #1f2937;
+  padding: 25px;
+  width: 300px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+}
+
+button {
+  padding: 10px 20px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.status {
+  display: none;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.loading { background: #facc15; color: black; }
+.success { background: #22c55e; }
+.error { background: #ef4444; }

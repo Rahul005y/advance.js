@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Loader</title>
+
+ <style>
+    body {
+  background: #0f172a;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.img-box {
+  background: #1e293b;
+  padding: 25px;
+  width: 300px;
+  color: white;
+  border-radius: 12px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  margin-bottom: 10px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+#image {
+  margin-top: 15px;
+  width: 100%;
+  border-radius: 8px;
+  display: none;
+}
+
+.status {
+  display: none;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.loading { background: #facc15; color: black; }
+.error { background: #ef4444; }
+
+ </style>
+ 
+</head>
+<body>
+
+  <div class="img-box">
+    <h2>Load Image</h2>
+    <button id="loadImg">Load</button>
+
+    <div class="status loading">Loading Image...</div>
+    <div class="status error">Cannot load image ❌</div>
+
+    <img id="image" src="" alt="">
+  </div>
+
+  <script src="Image Loader UI.js"></script>
+</body>
+</html>

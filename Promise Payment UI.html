@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment UI</title>
+ 
+  <style>
+    body {
+  background: #1e1b4b;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.pay-box {
+  background: #312e81;
+  color: white;
+  width: 300px;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.status {
+  display: none;
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 6px;
+}
+
+.loading { background: #facc15; color: black; }
+.success { background: #22c55e; }
+.error { background: #ef4444; }
+
+  </style>
+</head>
+<body>
+
+  <div class="pay-box">
+    <h2>Pay ₹500</h2>
+    <button id="payBtn">Pay Now</button>
+
+    <div class="status loading">Processing Payment...</div>
+    <div class="status success">Payment Successful ✔</div>
+    <div class="status error">Payment Failed ❌</div>
+  </div>
+
+  <script src="Promise Payment UI.js"></script>
+</body>
+</html>

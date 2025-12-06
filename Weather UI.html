@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather UI</title>
+  <style>
+    
+    body {
+  background: #082f49;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.weather-box {
+  background: #164e63;
+  padding: 25px;
+  width: 320px;
+  border-radius: 12px;
+  color: white;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  background: #38bdf8;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.status {
+  display: none;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.loading { background: #facc15; color: black; }
+.error { background: #ef4444; }
+.weather {
+  margin-top: 15px;
+  background: #0ea5e9;
+  padding: 10px;
+  border-radius: 6px;
+  display: none;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <div class="weather-box">
+    <h2>Weather Checker</h2>
+    <input type="text" id="city" placeholder="Enter city">
+    <button id="checkBtn">Check Weather</button>
+
+    <div class="status loading">Fetching Weather...</div>
+    <div class="weather"></div>
+    <div class="status error">City not found ❌</div>
+  </div>
+
+  <script src="Weather UI.js"></script>
+</body>
+</html>
